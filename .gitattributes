@@ -1,0 +1,4 @@
+* text=auto eol=lf
+*.sna binary
+*.rom binary
+*.wasm binary

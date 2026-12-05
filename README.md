@@ -1,11 +1,26 @@
-# Prehistorik 2 for ZX Spectrum 128K
+# Prehistorik 2 ZX
 
-Playable work-in-progress port with continuous-scrolling level 1 and PC-derived artwork.
+Play **Level 1** of Prehistorik 2 in a browser on an emulated ZX Spectrum.
+[Open the player](https://chvjak.github.io/Prehistoric2-zxspectrum/).
 
-[Play in your browser](https://chvjak.github.io/Prehistoric2-zxspectrum/) · [Releases](https://github.com/chvjak/Prehistoric2-zxspectrum/releases)
+[Download the latest snapshot](https://github.com/chvjak/Prehistoric2-zxspectrum/releases/latest)
+(`prehistorik2-level1.sna`) and load it in any ZX Spectrum 128K emulator
+(Fuse, ZEsarUX, Spectaculator and the like) with a 128K or +2 machine.
 
-Load `prehistorik2-level1.sna` in a Spectrum 128K emulator. The browser version uses JSSpeccy 3 (GPLv3).
+Keys: `O` `P` walk, `Q` jump, `A` down (caves, teleports), `SPACE` club,
+`CAPS SHIFT` pause (`SPACE` resumes), `M` music on / off; a Kempston joystick
+works too.
 
-Known limitations: S spawning is unfinished; intermittent sprite dropping and cliff-edge attribute inconsistencies remain. Some food pickups were removed to fit bonus-letter artwork. This is a development preview, not a finished game.
+The game logic is the Amstrad CPC version's, re-hosted tick for tick in Z80.
+Level 1 is one continuous level as on the PC, with tiles and sprites converted
+from the PC (DOS VGA) artwork and the CPC's music on the AY. This is a
+work-in-progress development preview: the S letter's spawn place is
+unfinished, sprites can drop out for a moment when many are on screen, and
+some cliff edges show the wrong paper colour.
 
-Original game and artwork belong to Titus. Unofficial fan port.
+The browser runs the snapshot on an emulated +3. Emulator sources and
+licences are in `emulator/`. The +3 ROMs are copyright Amstrad and
+distributed with the emulator.
+
+Prehistorik 2 (c) 1993 Titus. An unofficial fan port, not affiliated with or
+endorsed by the rights holders.
