@@ -2,7 +2,7 @@
 
 Playable work-in-progress port with continuous-scrolling level 1 and PC-derived artwork.
 
-[Play in your browser](https://chvjak.github.io/Prehistoric2-spectrum/) · [Releases](https://github.com/chvjak/Prehistoric2-spectrum/releases)
+[Play in your browser](https://chvjak.github.io/Prehistoric2-zxspectrum/) · [Releases](https://github.com/chvjak/Prehistoric2-zxspectrum/releases)
 
 Load `prehistorik2-level1.sna` in a Spectrum 128K emulator. The browser version uses JSSpeccy 3 (GPLv3).
 
